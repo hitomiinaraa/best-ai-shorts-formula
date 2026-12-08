@@ -4,3 +4,4 @@ const entry = `0-2s: alarm 06:00+"My AI farmed all night"+"balance moved"=loop "
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// Revision: re-checked hook, caption and retention locks against the brief; entry text unchanged.
